@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore the Opportunity | Build Freedom & Lifestyle</title>
+  <meta name="description" content="Discover how to build a flexible business around your lifestyle, create additional income, and enjoy personal development." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts & Lucide Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cream: '#FAF8F5',
+              sand: '#F2ECE1',
+              gold: '#C5A059',
+              dark: '#1C1917',
+              muted: '#78716C',
+              rose: '#E8D5C4'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-brand-cream text-brand-dark font-sans antialiased selection:bg-brand-gold selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-brand-cream/90 backdrop-blur-md border-b border-stone-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <a href="#" class="font-serif text-2xl font-bold tracking-tight text-brand-dark">LIFESTYLE<span class="text-brand-gold">.</span></a>
+        
+        <nav class="hidden md:flex space-x-8 text-sm font-medium text-brand-muted">
+          <a href="#" class="hover:text-brand-dark transition-colors">Home</a>
+          <a href="#lifestyle" class="hover:text-brand-dark transition-colors">Lifestyle</a>
+          <a href="#travel" class="hover:text-brand-dark transition-colors">Travel</a>
+          <a href="#why-oriflame" class="hover:text-brand-dark transition-colors">Why Oriflame</a>
+          <a href="#how-it-works" class="hover:text-brand-dark transition-colors">How It Works</a>
+          <a href="#faq" class="hover:text-brand-dark transition-colors">FAQ</a>
+        </nav>
+
+        <a href="#connect" class="bg-brand-dark text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-brand-gold transition-all duration-300 shadow-sm">
+          Get Started
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative py-20 lg:py-32 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-8">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-brand-sand text-brand-dark text-xs font-semibold tracking-wider uppercase">
+            Aspirational Entrepreneurship
+          </span>
+          <h1 class="font-serif text-4xl sm:text-6xl font-medium tracking-tight text-brand-dark leading-[1.15]">
+            What If Your Business Could Give You <span class="italic font-normal text-brand-gold">More Freedom?</span>
+          </h1>
+          <p class="text-lg text-brand-muted leading-relaxed max-w-2xl">
+            Explore the opportunity to build a flexible business tailored around your life, family, and personal goals—backed by a globally trusted beauty and wellness brand.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#connect" class="inline-flex justify-center items-center px-8 py-4 rounded-full bg-brand-dark text-white font-medium hover:bg-brand-gold transition-all shadow-md">
+              I’m Interested – Tell Me More
+            </a>
+            <a href="#connect" class="inline-flex justify-center items-center px-8 py-4 rounded-full bg-white border border-stone-300 text-brand-dark font-medium hover:bg-brand-sand transition-all">
+              Explore the Opportunity
+            </a>
+          </div>
+        </div>
+        <div class="lg:col-span-5 relative">
+          <div class="relative mx-auto max-w-md lg:max-w-none">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="Travel and Freedom" class="rounded-3xl shadow-2xl object-cover h-[480px] w-full" />
+            <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl max-w-xs hidden sm:block border border-stone-100">
+              <p class="font-serif italic text-brand-dark text-lg">"Designed around your life, not the other way around."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lifestyle & Freedom Section -->
+  <section id="lifestyle" class="py-20 bg-white border-y border-stone-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark">Designed For How You Want To Live</h2>
+        <p class="text-brand-muted">Discover how an Oriflame business aligns with your personal vision of balance and growth.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 hover:shadow-lg transition-all">
+          <i data-lucide="clock" class="w-8 h-8 text-brand-gold mb-6"></i>
+          <h3 class="text-xl font-semibold mb-3">Flexible Business</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Set your own schedule and build your business fully around existing career or personal commitments.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 hover:shadow-lg transition-all">
+          <i data-lucide="trending-up" class="w-8 h-8 text-brand-gold mb-6"></i>
+          <h3 class="text-xl font-semibold mb-3">Additional Income Opportunity</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Work towards creating a supplementary income stream based entirely on your own effort and momentum.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 hover:shadow-lg transition-all">
+          <i data-lucide="sparkles" class="w-8 h-8 text-brand-gold mb-6"></i>
+          <h3 class="text-xl font-semibold mb-3">Personal Growth</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Develop lifelong business, sales, leadership, and digital communication skills through guided resources.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 hover:shadow-lg transition-all">
+          <i data-lucide="users" class="w-8 h-8 text-brand-gold mb-6"></i>
+          <h3 class="text-xl font-semibold mb-3">Community & Networking</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Join an encouraging, supportive global community of like-minded entrepreneurs and creators.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 hover:shadow-lg transition-all">
+          <i data-lucide="plane" class="w-8 h-8 text-brand-gold mb-6"></i>
+          <h3 class="text-xl font-semibold mb-3">Memorable Experiences</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Unlock opportunities to attend international conferences, celebrations, and networking trips.</p>
+        </div>
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 hover:shadow-lg transition-all">
+          <i data-lucide="heart" class="w-8 h-8 text-brand-gold mb-6"></i>
+          <h3 class="text-xl font-semibold mb-3">Beauty & Wellness Focus</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Represent high-quality, daily-use Swedish products that enhance personal confidence and well-being.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <a href="#connect" class="inline-flex items-center text-brand-dark font-medium border-b-2 border-brand-gold pb-1 hover:text-brand-gold transition-colors">
+          Tell Me More <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Travel & Experiences Section -->
+  <section id="travel" class="py-20 bg-brand-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-brand-sand rounded-3xl p-8 sm:p-16 overflow-hidden relative">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <div class="space-y-6">
+            <h2 class="font-serif text-3xl sm:text-5xl text-brand-dark leading-tight">
+              Build a Business. Create Experiences. See More of the World.
+            </h2>
+            <p class="text-brand-muted leading-relaxed">
+              The Oriflame experience is about much more than products—it's about connection, travel, and personal discovery. Build relationships across borders and join inspiring national and international events.
+            </p>
+            <div>
+              <a href="#connect" class="inline-block bg-brand-dark text-white px-8 py-4 rounded-full font-medium hover:bg-brand-gold transition-all shadow-md">
+                I Want to Know More
+              </a>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=400&q=80" alt="Travel Destination" class="rounded-2xl shadow-md h-56 w-full object-cover" />
+            <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=400&q=80" alt="Networking Event" class="rounded-2xl shadow-md h-56 w-full object-cover mt-8" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Oriflame? -->
+  <section id="why-oriflame" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark mb-4">Why Partner With Oriflame?</h2>
+        <p class="text-brand-muted">A modern business model backed by dynamic support, heritage, and high-demand products.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="flex gap-5 p-6 rounded-2xl border border-stone-100 bg-brand-cream">
+          <div class="bg-white p-3 rounded-xl border border-stone-200 shrink-0 h-fit">
+            <i data-lucide="award" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Global Heritage Brand</h3>
+            <p class="text-brand-muted text-sm leading-relaxed">Leverage decades of established expertise in high-quality Swedish beauty and personal wellness products.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5 p-6 rounded-2xl border border-stone-100 bg-brand-cream">
+          <div class="bg-white p-3 rounded-xl border border-stone-200 shrink-0 h-fit">
+            <i data-lucide="compass" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Build at Your Own Pace</h3>
+            <p class="text-brand-muted text-sm leading-relaxed">No mandatory quotas or rigid schedules. Scale your involvement entirely on your own terms and timeline.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5 p-6 rounded-2xl border border-stone-100 bg-brand-cream">
+          <div class="bg-white p-3 rounded-xl border border-stone-200 shrink-0 h-fit">
+            <i data-lucide="book-open" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Comprehensive Training & Support</h3>
+            <p class="text-brand-muted text-sm leading-relaxed">Access direct digital tools, personal mentorship, and structured training materials from day one.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5 p-6 rounded-2xl border border-stone-100 bg-brand-cream">
+          <div class="bg-white p-3 rounded-xl border border-stone-200 shrink-0 h-fit">
+            <i data-lucide="repeat" class="w-6 h-6 text-brand-gold"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Products People Use Daily</h3>
+            <p class="text-brand-muted text-sm leading-relaxed">Share consumables people already use every morning and evening—skincare, body care, and wellness.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="#connect" class="inline-flex justify-center items-center px-8 py-3.5 rounded-full bg-brand-dark text-white font-medium hover:bg-brand-gold transition-all">
+          Start Your Journey
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="py-20 bg-brand-cream border-t border-stone-200/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark mb-4">How Simple It Is To Begin</h2>
+        <p class="text-brand-muted">A clear, pressure-free path to explore the possibilities.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+          <span class="text-4xl font-serif text-brand-gold font-bold mb-4 block">01</span>
+          <h3 class="text-xl font-semibold mb-3">Register Your Interest</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Fill out the brief contact form below to request detailed, personalized information.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+          <span class="text-4xl font-serif text-brand-gold font-bold mb-4 block">02</span>
+          <h3 class="text-xl font-semibold mb-3">Learn How It Works</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">We will connect for a casual conversation to walk through the business model, products, and support system.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+          <span class="text-4xl font-serif text-brand-gold font-bold mb-4 block">03</span>
+          <h3 class="text-xl font-semibold mb-3">Decide Your Next Step</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Evaluate if this aligns with your personal goals. Choose your pace with full freedom and clarity.</p>
+        </div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <a href="#connect" class="inline-flex justify-center items-center px-8 py-3.5 rounded-full bg-brand-gold text-white font-medium hover:bg-brand-dark transition-all shadow-md">
+          Start the Conversation
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof Placeholder Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-16">
+        <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark mb-4">Real Journeys & Experiences</h2>
+        <p class="text-brand-muted">Stories from partners building flexible opportunities across the globe.</p>
+      </div>
+
+      <!-- Testimonial Grid (Easily replaceable placeholders) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 flex flex-col justify-between">
+          <p class="text-brand-muted italic text-sm mb-6">"[Replace with partner quote about flexibility, building a secondary income stream, or enjoying work-life balance.]"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-brand-sand flex items-center justify-center font-bold text-brand-dark">P1</div>
+            <div>
+              <p class="font-semibold text-sm">Partner Name</p>
+              <p class="text-xs text-brand-muted">City / Location</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 flex flex-col justify-between">
+          <p class="text-brand-muted italic text-sm mb-6">"[Replace with partner quote about travel experiences, personal growth, or support from the community.]"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-brand-sand flex items-center justify-center font-bold text-brand-dark">P2</div>
+            <div>
+              <p class="font-semibold text-sm">Partner Name</p>
+              <p class="text-xs text-brand-muted">City / Location</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-brand-cream border border-stone-100 flex flex-col justify-between">
+          <p class="text-brand-muted italic text-sm mb-6">"[Replace with partner quote regarding beauty products, skill development, or starting part-time.]"</p>
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-brand-sand flex items-center justify-center font-bold text-brand-dark">P3</div>
+            <div>
+              <p class="font-semibold text-sm">Partner Name</p>
+              <p class="text-xs text-brand-muted">City / Location</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lead Capture Section -->
+  <section id="connect" class="py-20 bg-brand-sand/50 border-t border-stone-200/60">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white p-8 sm:p-12 rounded-3xl shadow-xl border border-stone-100">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark mb-4">Ready to Explore the Opportunity?</h2>
+          <p class="text-brand-muted text-sm sm:text-base">Leave your details below and I’ll personally reach out to explain how the business works, share information, and answer your questions.</p>
+        </div>
+
+        <!-- Formspree Connected Lead Form -->
+        <form action="https://formspree.io/f/xvgzgqpr" method="POST" class="space-y-6">
+          
+          <!-- Hidden Recipient Config -->
+          <input type="hidden" name="_to" value="donpraise2@gmail.com">
+          <input type="hidden" name="_subject" value="New Oriflame Business Enquiry">
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">Full Name *</label>
+              <input type="text" id="name" name="name" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm" />
+            </div>
+            <div>
+              <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">WhatsApp / Phone Number *</label>
+              <input type="tel" id="phone" name="phone" required placeholder="+123 456 7890" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">Email Address *</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm" />
+            </div>
+            <div>
+              <label for="location" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">City / Country *</label>
+              <input type="text" id="location" name="location" required placeholder="e.g. Lagos, Nigeria" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div>
+              <label for="interest" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">What Interests You Most?</label>
+              <select id="interest" name="interest" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm bg-white">
+                <option value="Extra income opportunity">Extra income opportunity</option>
+                <option value="Flexible business">Flexible business</option>
+                <option value="Travel & lifestyle">Travel & lifestyle</option>
+                <option value="Beauty & wellness products">Beauty & wellness products</option>
+                <option value="Simply want more information">I simply want more information</option>
+              </select>
+            </div>
+            <div>
+              <label for="preferred_contact" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">Preferred Contact Method</label>
+              <select id="preferred_contact" name="preferred_contact" class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm bg-white">
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="Email">Email</option>
+                <option value="Phone Call">Phone Call</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="message" class="block text-xs font-semibold uppercase tracking-wider text-brand-dark mb-2">Optional Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell me a bit about your goals or questions..." class="w-full px-4 py-3 rounded-xl border border-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-gold/50 transition-all text-sm"></textarea>
+          </div>
+
+          <div class="text-center pt-2">
+            <button type="submit" class="w-full sm:w-auto px-10 py-4 rounded-full bg-brand-dark text-white font-medium hover:bg-brand-gold transition-all shadow-lg text-base">
+              Send My Details
+            </button>
+          </div>
+
+          <p class="text-center text-xs text-brand-muted mt-4">
+            <i data-lucide="lock" class="w-3 h-3 inline mr-1"></i> Your information is strictly private and will only be used to respond to your specific enquiry.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="font-serif text-3xl sm:text-4xl text-brand-dark mb-4">Frequently Asked Questions</h2>
+        <p class="text-brand-muted">Clear, transparent answers about the opportunity.</p>
+      </div>
+
+      <div class="space-y-6">
+        <div class="p-6 rounded-2xl bg-brand-cream border border-stone-100">
+          <h3 class="font-semibold text-lg mb-2">What is Oriflame?</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Oriflame is an established international beauty and wellness company that offers high-quality products alongside a flexible social-selling entrepreneurship model.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-cream border border-stone-100">
+          <h3 class="font-semibold text-lg mb-2">How does the business opportunity work?</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">You share beauty and wellness products with others and build a personal network. Earnings and rewards are based on sales generated through your personal effort and team growth.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-cream border border-stone-100">
+          <h3 class="font-semibold text-lg mb-2">Do I need previous sales experience?</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">No prior experience is necessary. Comprehensive training, mentorship, and step-by-step digital tools are provided to help you learn along the way.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-cream border border-stone-100">
+          <h3 class="font-semibold text-lg mb-2">Can I do this alongside my current job?</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">Yes. Many partners start part-time, building their activities around their existing careers, studies, or family commitments.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-brand-cream border border-stone-100">
+          <h3 class="font-semibold text-lg mb-2">Is this an online business?</h3>
+          <p class="text-brand-muted text-sm leading-relaxed">You can run your business mostly or entirely online using social media, personalized digital catalogs, and online messaging—or offline if you prefer personal interactions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-20 bg-brand-dark text-white text-center">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      <h2 class="font-serif text-3xl sm:text-5xl leading-tight">Your Next Chapter Could Start With One Conversation.</h2>
+      <p class="text-stone-300 max-w-xl mx-auto leading-relaxed">Curious about what an Oriflame business could look like for you? Leave your details and let's have a friendly, pressure-free chat.</p>
+      <div>
+        <a href="#connect" class="inline-block bg-brand-gold text-white px-8 py-4 rounded-full font-medium hover:bg-white hover:text-brand-dark transition-all shadow-lg">
+          I'm Ready to Learn More
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-6">
+      <div>
+        <p class="font-serif text-lg font-bold text-white mb-1">LIFESTYLE<span class="text-brand-gold">.</span></p>
+        <p class="text-xs text-stone-500">Independent Oriflame Business Brand Partner</p>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="https://wa.me/" target="_blank" class="hover:text-white transition-colors flex items-center gap-2">
+          <i data-lucide="message-circle" class="w-4 h-4 text-brand-gold"></i> Direct WhatsApp
+        </a>
+        <a href="mailto:donpraise2@gmail.com" class="hover:text-white transition-colors">Contact Email</a>
+      </div>
+
+      <p class="text-xs text-stone-500">© 2026 All rights reserved. Income claims are not guaranteed; earnings depend on individual effort and time commitment.</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
